@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: gta6-auto-clips
+    runtime: docker
+    plan: starter
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-6.2-astra
